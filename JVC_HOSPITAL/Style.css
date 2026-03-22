@@ -1,0 +1,227 @@
+*{
+    margin: 0;
+    
+}
+
+.Cover{
+    margin-top: 0px;
+    border: 1px solid transparent;
+    background-size: cover;
+    animation: slideshow 20s infinite;
+    border-bottom-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+@keyframes slideshow{
+    0%   { background-image: url('Image-Logo/5.png'); }
+    33%  { background-image: url('Image-Logo/3.png'); }
+    66%  { background-image: url('Image-Logo/2.png'); }
+    100% { background-image: url('Image-Logo/4.png'); }
+}
+
+.MainNav {
+    margin: 20px;
+    height: 65px;
+    border: 2px solid black;
+    border-radius: 20px;
+    display: flex;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.15) 0px 3px 3px 0px;
+}
+
+.Logo {
+    width: 26%;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    padding-left: 30px;
+  
+}
+.Logo img {
+    margin-top: 0;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+.Logo h5 {
+    margin-top: 24px;
+}
+
+
+.Content {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-left: 10px;
+    padding-right: 35px;
+}
+
+.Content ul {
+    display: flex;
+    margin-top: 23px;
+    margin-left: 20px;
+    margin-right: 50px;
+    list-style: none;
+}
+.Content li {
+    
+    text-decoration: none;
+    margin-left: 12px;
+    margin-right: 12px;
+    transition: .5s ease-in-out;
+}
+.Content li:hover{
+    text-decoration: underline;
+    color: orange;
+}
+.Select-Container {
+    width: 100px;
+}
+
+.Select-Container select {
+    width: 100%;
+    border: transparent;
+}
+
+.Select-Container2 {
+    width: 120px;
+}
+
+.Select-Container2 select {
+    width: 100%;
+    border: transparent;
+}
+
+.Select-Container select:hover{
+    text-decoration: underline;
+    color: orange;
+}
+
+.Select-Container2 select:hover{
+      text-decoration: underline;
+    color: orange;
+}
+
+.MiniLogi{
+  
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    margin-left: 20px;
+    padding-right: 20px;
+
+}
+
+.MiniLogi ul {
+  
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    list-style: none;
+    
+}
+
+.MiniLogi li {
+    
+    margin-top: 22px;
+    margin-left: 5px;
+    margin-right: 10px;
+}
+.MiniLogi a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.ContentIndex {
+    max-width: auto;
+    height: 80dvh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.HeaderTitle {
+   
+    margin: 125px;
+    color:  white;
+    padding: 10px;
+}
+
+.HeaderTitle h1 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.HeaderTitle p {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.button_consult {
+    display: flex;
+    justify-content: center;
+  
+}
+
+.button_consult button {
+    border-radius: 10px;
+    padding: 7px;
+    width: 150px;
+    border-color: transparent;
+    transition: .5s ease;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+.consult:hover {
+    border-radius: 20px;
+    padding: 7px;
+    width: 150px;
+    border-color: transparent;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+
+.MiniNav {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    height: 295px;
+}
+
+.MiniNav img {
+    position: relative;
+    top:-130px;
+    left: -30px;
+} 
+.SecMin{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    position:relative;
+}
+.SecContene{
+    border: 2px solid green;
+    background-color: white;
+    height: 100px;
+    width: 95%;
+    border-radius: 20px;
+    margin-left: 25px;
+}
+
+.SecContene ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: start;
+    list-style: none;
+  
+}
+
+.SecContene li {
+    margin-top: 20px;
+    margin-right: 35px;
+    border: 3px solid black;
+    text-align: center;
+    
+}
